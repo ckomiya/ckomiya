@@ -24,6 +24,8 @@
 
 | Proyecto | Qué es | Enlaces |
 |---|---|---|
+| 👷 **Capataz** *(en desarrollo)* | Agentes de IA que programan por lotes, dirigidos por un programa en Python sin IA: reparte las tareas, corre las pruebas y las manda a revisar a otro modelo. Incluye configurador, monitor web y una oficina animada. | [Código y demo](https://github.com/ckomiya/capataz-suite/blob/main/README.es.md) |
+| 🧠 **vegapunk-agents** *(en desarrollo)* | Patrón de arquitectura multiagente open source: seis agentes con sesgos deliberados que se coordinan por una memoria compartida, con aprobación humana. Especificación e implementaciones en Claude Code y LangGraph. | [Artículos](https://dev.to/ckomiya/series/47103) · [Código](https://github.com/ckomiya/vegapunk-agents) |
 | 🌊 **Vigía ENOS** | Monitorea El Niño en la costa peruana: evolución del ICEN y el RONI, con KPIs del estado actual (Neutro, El Niño o La Niña). | [Demo](https://vigia-enos.onrender.com/) · [Código](https://github.com/ckomiya/vigia-enos) |
 | 🚨 **Observatorio de Denuncias Policiales del Perú** | Explora las denuncias registradas en el Perú con un mapa por distrito y la evolución mensual por departamento, sobre datos abiertos de la PNP (SIDPOL). | [Demo](https://denuncias-pnp.streamlit.app/) · [Código](https://github.com/ckomiya/data_science_denuncias_pnp) |
 | 🏑 **Gate Datos** | Todos los resultados del gateball peruano desde 2014: busca jugadores, equipos y torneos, organizados por año. | [Web](https://gatedatos.org.pe/) · [Código](https://github.com/ckomiya/kantokeando-data) |
